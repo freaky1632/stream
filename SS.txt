@@ -18,29 +18,29 @@ https://live5.tdm.com.mo/ch5/info_ch5.live/playlist.m3u8
 https://tv-stream-test.daydreamer-json.cc/fe8bf835820fb530467f75a9cb761504/hevc/playlist.m3u8
 
 #EXTINF:0 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4c/NHK_logo_2020.svg/960px-NHK_logo_2020.svg.png" tvg-id="NHK東京・総合_jp" group-title="JP", JP_NHK G
-http://67.215.237.218:5002/hdgd01.m3u8?gid=hdgd01&token=guoziyun&channel=zhongying&uin=159413&ts=0&sign=&playseek=0
+http://203.156.125.135:5002/hdgd01.m3u8?gid=hdgd01&token=guoziyun&channel=zhongying&uin=213241&ts=0&sign=&playseek=0
 #EXTINF:0 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4c/NHK_logo_2020.svg/960px-NHK_logo_2020.svg.png" tvg-id="NHK東京・教育_jp" group-title="JP", JP_NHK E
-http://67.215.237.218:5002/hdgd02.m3u8?gid=hdgd02&token=guoziyun&channel=zhongying&uin=159413&ts=0&sign=&playseek=0
+http://203.156.125.135:5002/hdgd02.m3u8?gid=hdgd02&token=guoziyun&channel=zhongying&uin=159413&ts=0&sign=&playseek=0
 #EXTINF:0 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5e/Nippon_TV_logo_2014.svg/1280px-Nippon_TV_logo_2014.svg.png" tvg-id="日本テレビ_jp" group-title="JP",JP_NTV
-http://67.215.237.218:5002/hdgd03.m3u8?gid=hdgd03&token=guoziyun&channel=zhongying&uin=159413&ts=0&sign=&playseek=0
+http://203.156.125.135:5002/hdgd03.m3u8?gid=hdgd03&token=guoziyun&channel=zhongying&uin=159413&ts=0&sign=&playseek=0
 #EXTINF:0 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/51/TV_Asahi_Logo.svg/1280px-TV_Asahi_Logo.svg.png" tvg-id="テレビ朝日_jp" group-title="JP",JP_TV Asahi
-http://67.215.237.218:5002/hdgd06.m3u8?gid=hdgd06&token=guoziyun&channel=zhongying&uin=159413&ts=0&sign=&playseek=0
+http://203.156.125.135:5002/hdgd06.m3u8?gid=hdgd06&token=guoziyun&channel=zhongying&uin=159413&ts=0&sign=&playseek=0
 #EXTINF:0 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/1/14/Tokyo_Broadcasting_System_logo_2020.svg/960px-Tokyo_Broadcasting_System_logo_2020.svg.png" tvg-id="TBS_jp" group-title="JP", JP_TBS
-http://67.215.237.218:5002/hdgd04.m3u8?gid=hdgd04&token=guoziyun&channel=zhongying&uin=159413&ts=0&sign=&playseek=0
+http://203.156.125.135:5002/hdgd04.m3u8?gid=hdgd04&token=guoziyun&channel=zhongying&uin=159413&ts=0&sign=&playseek=0
 #EXTINF:0 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0c/TV_Tokyo_logo_2023.svg/330px-TV_Tokyo_logo_2023.svg.png" tvg-id="テレ東_jp" group-title="JP",JP_TV Tokyo
-http://67.215.237.218:5002/hdgd07.m3u8?gid=hdgd07&token=guoziyun&channel=zhongying&uin=159413&ts=0&sign=&playseek=0
+http://203.156.125.135:5002/hdgd07.m3u8?gid=hdgd07&token=guoziyun&channel=zhongying&uin=159413&ts=0&sign=&playseek=0
 #EXTINF:0 tvg-logo="https://upload.wikimedia.org/wikipedia/it/thumb/a/ad/Fuji_tv_logo.png/250px-Fuji_tv_logo.png" tvg-id="フジテレビ_jp" group-title="JP", JP_Fuji TV
-http://67.215.237.218:5002/hdgd05.m3u8?gid=hdgd05&token=guoziyun&channel=zhongying&uin=159413&ts=0&sign=&playseek=0
+http://203.156.125.135:5002/hdgd05.m3u8?gid=hdgd05&token=guoziyun&channel=zhongying&uin=159413&ts=0&sign=&playseek=0
 #EXTINF:0 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6f/Tokyo_metropolitan_television_logo_%28rainbow%29.svg/960px-Tokyo_metropolitan_television_logo_%28rainbow%29.svg.png" tvg-id="TOKYO・MX_jp" group-title="JP", JP_Tokyo MX 1
-http://67.215.237.218:5002/hdgd08.m3u8?gid=hdgd08&token=guoziyun&channel=zhongying&uin=159413&ts=0&sign=&playseek=0
+http://203.156.125.135:5002/hdgd08.m3u8?gid=hdgd08&token=guoziyun&channel=zhongying&uin=159413&ts=0&sign=&playseek=0
 #EXTINF:0 tvg-logo="https://www.freepnglogos.com/uploads/mtv-png-logo/mtv-brand-png-logo-15.png" tvg-id="MTV_jp" group-title="JP", JP_MTV
-http://67.215.237.218:5002/cs18.m3u8?gid=cs18&token=guoziyun&channel=zhongying&uin=159413&ts=0&sign=&playseek=0
+http://203.156.125.135:5002/cs18.m3u8?gid=cs18&token=guoziyun&channel=zhongying&uin=159413&ts=0&sign=&playseek=0
 #EXTINF:0 tvg-logo="https://www.ogaki-tv.co.jp/services/tv/img/channel/logo_kayopops.png" tvg-id="歌謡ポップスチャンネル_jp" group-title="JP",JP_CS Kayopops
-http://67.215.237.218:5002/cs13.m3u8?gid=cs13&token=guoziyun&channel=zhongying&uin=159413&ts=0&sign=&playseek=0
+http://203.156.125.135:5002/cs13.m3u8?gid=cs13&token=guoziyun&channel=zhongying&uin=159413&ts=0&sign=&playseek=0
 #EXTINF:0 tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/News24.svg/500px-News24.svg.png" tvg-id="日テレNEWS24_jp" group-title="JP", xxx
 https://haru.charandom.blog/stream/jp/ntv_news24/stream-output.m3u8?mode=hls
 #EXTINF:0 tvg-logo="https://tvguide.myjcom.jp/monomedia/ch_logo/jcom/logo-65406-152-400x400.png" tvg-id="TBS-NEWS_jp" group-title="JP", JP_TBS News
-http://67.215.237.218:5002/cs11.m3u8?gid=cs11&token=guoziyun&channel=zhongying&uin=159413&ts=0&sign=&playseek=0
+http://203.156.125.135:5002/cs11.m3u8?gid=cs11&token=guoziyun&channel=zhongying&uin=159413&ts=0&sign=&playseek=0
 
 #EXTINF:0 tvg-logo="https://channel.rakuten.co.jp/service/img/logo/chlogo-with-number/104_ntvnews.png" tvg-id="rch_47" group-title="JP",JP_RT NTV News*
 https://cdn-apne1.tsv2.amagi.tv/linear/amg01287-rakutentvjapan-news1hlscmaf-rakutenjp/playlist.m3u8
@@ -54,8 +54,6 @@ https://cdn-apne1.tsv2.amagi.tv/linear/amg01287-rakutentvjapan-news3hlscmaf-raku
 https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01287-rakutentvjapan-ntv-newsselect-cmaf-rakutenjp/playlist.m3u8
 #EXTINF:0 tvg-logo="https://channel.rakuten.co.jp/service/img/logo/chlogo-with-number/111_oriconnews_02.png" tvg-id="rch_54" group-title="JP",JP_RT Oricon News*
 https://cdn-apne1.tsv2.amagi.tv/linear/amg01287-rakutentvjapan-news2cmafhls-rakutenjp/playlist.m3u8
-#EXTINF:0 tvg-logo="https://channel.rakuten.co.jp/service/img/logo/chlogo-with-number/186_traintravel.png" tvg-id="rch_30" group-title="JP",JP_RT Tetsudo_Tabi*
-https://cdn-apne1.tsv2.amagi.tv/linear/amg01287-rakutentvjapan-tandtcmaf-rakutenjp/playlist.m3u8
 #EXTINF:0 tvg-logo="https://channel.rakuten.co.jp/service/img/logo/chlogo-with-number/232_enka.png" tvg-id="rch_85" group-title="JP",JP_RT Enka_Kayo*
 https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01287-rakutentvjapan-enka-cmaf-rakutenjp/playlist.m3u8
 
